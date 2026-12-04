@@ -1,4 +1,4 @@
-# SearchIQS Ashford, CT - Land Records Scraper
+# SearchIQS Ashford CT - Land Records Scraper
 
 Scrapes land records from the last 80 days from https://www.searchiqs.com/CTASH/
 using Python HTTP requests + BeautifulSoup (no Selenium/Playwright/Puppeteer or
